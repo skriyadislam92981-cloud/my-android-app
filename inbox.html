@@ -1,0 +1,310 @@
+# my-android-app
+My Android application project
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শিশু শিক্ষা বই</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f0f7ff;
+ color:#222;
+ text-align:center;
+}
+header{
+ background:#1769aa;
+ color:white;
+ padding:25px 10px;
+}
+header h1{margin:0;font-size:28px}
+header p{margin-bottom:0}
+nav{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:8px;
+ padding:12px;
+ background:#fff;
+}
+button{
+ border:0;
+ border-radius:9px;
+ padding:11px 15px;
+ background:#ff9800;
+ color:white;
+ font-size:15px;
+ cursor:pointer;
+}
+main{padding:15px}
+.section{
+ display:none;
+ background:white;
+ padding:18px;
+ border-radius:14px;
+ margin:10px auto;
+ max-width:750px;
+ box-shadow:0 2px 10px #ddd;
+}
+.section.active{display:block}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(75px,1fr));
+ gap:10px;
+}
+.item{
+ background:#e5f3ff;
+ padding:15px 5px;
+ border-radius:10px;
+ font-size:23px;
+ color:#075a9c;
+ font-weight:bold;
+}
+.item small{
+ display:block;
+ font-size:12px;
+ color:#333;
+ margin-top:5px;
+}
+.poem{
+ background:#fff3d9;
+ padding:13px;
+ margin:12px 0;
+ border-radius:10px;
+ line-height:2;
+}
+table{
+ width:100%;
+ border-collapse:collapse;
+ margin-top:15px;
+}
+td,th{
+ border:1px solid #ddd;
+ padding:9px;
+}
+th{background:#d8edff}
+footer{
+ background:#1769aa;
+ color:white;
+ padding:15px;
+ margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📚 শিশু শিক্ষা বই</h1>
+<p>খেলতে খেলতে শিখি, আনন্দে বড় হই</p>
+</header>
+
+<nav>
+<button onclick="show('home')">হোম</button>
+<button onclick="show('swar')">স্বরবর্ণ</button>
+<button onclick="show('banjon')">ব্যঞ্জনবর্ণ</button>
+<button onclick="show('kar')">কার</button>
+<button onclick="show('poem')">ছড়া</button>
+<button onclick="show('english')">English</button>
+<button onclick="show('numbers')">সংখ্যা</button>
+<button onclick="show('table')">নামতা</button>
+</nav>
+
+<main>
+
+<div id="home" class="section active">
+<h2>স্বাগতম শিশু শিক্ষা বইয়ে</h2>
+<p>এই বই থেকে বাংলা ও ইংরেজি শিখতে পারবে।</p>
+<h3>আজ থেকেই শেখা শুরু করো!</h3>
+</div>
+
+<div id="swar" class="section">
+<h2>বাংলা স্বরবর্ণ</h2>
+<div class="grid" id="swarGrid"></div>
+</div>
+
+<div id="banjon" class="section">
+<h2>বাংলা ব্যঞ্জনবর্ণ</h2>
+<div class="grid" id="banjonGrid"></div>
+</div>
+
+<div id="kar" class="section">
+<h2>স্বরবর্ণের কার</h2>
+<div class="grid" id="karGrid"></div>
+<h3>কার চিহ্নের উদাহরণ</h3>
+<div class="grid">
+<div class="item">কা<small>আ-কার</small></div>
+<div class="item">কি<small>ই-কার</small></div>
+<div class="item">কী<small>ঈ-কার</small></div>
+<div class="item">কু<small>উ-কার</small></div>
+<div class="item">কূ<small>ঊ-কার</small></div>
+<div class="item">কৃ<small>ঋ-কার</small></div>
+<div class="item">কে<small>এ-কার</small></div>
+<div class="item">কৈ<small>ঐ-কার</small></div>
+<div class="item">কো<small>ও-কার</small></div>
+<div class="item">কৌ<small>ঔ-কার</small></div>
+</div>
+</div>
+
+<div id="poem" class="section">
+<h2>শিশুদের পাঁচটি ছোট ছড়া</h2>
+<div class="poem">
+<h3>১. সকাল</h3>
+সকাল হলো সূর্য হাসে,<br>
+পাখি ডাকে গাছের পাশে।<br>
+নতুন দিনে নতুন আশা,<br>
+শিখব মোরা ভালো ভাষা।
+</div>
+<div class="poem">
+<h3>২. ফুল</h3>
+ফুল ফুটেছে বাগান জুড়ে,<br>
+প্রজাপতি আসে উড়ে।<br>
+ফুলের গন্ধ মন ভরায়,<br>
+সবার মনে আনন্দ ছড়ায়।
+</div>
+<div class="poem">
+<h3>৩. পাখি</h3>
+ছোট্ট পাখি ডালে বসে,<br>
+মিষ্টি সুরে গান যে ভাসে।<br>
+নীল আকাশে ডানা মেলে,<br>
+উড়ে চলে মনের খেয়ালে।
+</div>
+<div class="poem">
+<h3>৪. পড়াশোনা</h3>
+বই খুলে আজ পড়তে বসি,<br>
+নতুন কিছু শিখতে ভালোবাসি।<br>
+জ্ঞান দিয়ে গড়ব দেশ,<br>
+শিখব মোরা প্রতিদিন বেশ।
+</div>
+<div class="poem">
+<h3>৫. নদী</h3>
+নদীর জলে ঢেউ যে খেলে,<br>
+নৌকা চলে পালটি মেলে।<br>
+সবুজ মাঠের পাশে নদী,<br>
+বাংলা আমার বড়ই নিরবধি।
+</div>
+</div>
+
+<div id="english" class="section">
+<h2>English Alphabet A-Z</h2>
+<div class="grid" id="englishGrid"></div>
+</div>
+
+<div id="numbers" class="section">
+<h2>বাংলা ও ইংরেজি সংখ্যা ১–১০০</h2>
+<table>
+<thead>
+<tr><th>সংখ্যা</th><th>বাংলা বানান</th><th>English</th></tr>
+</thead>
+<tbody id="numberBody"></tbody>
+</table>
+</div>
+
+<div id="table" class="section">
+<h2>নামতা ১–১০</h2>
+<div id="tableContent"></div>
+</div>
+
+</main>
+
+<footer>
+<p>শিশু শিক্ষা বই | শেখার আনন্দ সবার জন্য</p>
+</footer>
+
+<script>
+function show(id){
+ document.querySelectorAll('.section').forEach(s=>{
+  s.classList.remove('active');
+ });
+ document.getElementById(id).classList.add('active');
+ window.scrollTo(0,0);
+}
+
+const swar=['অ','আ','ই','ঈ','উ','ঊ','ঋ','এ','ঐ','ও','ঔ'];
+document.getElementById('swarGrid').innerHTML=
+swar.map((x,i)=>`<div class="item">${x}<small>${i+1}</small></div>`).join('');
+
+const banjon=[
+'ক','খ','গ','ঘ','ঙ','চ','ছ','জ','ঝ','ঞ',
+'ট','ঠ','ড','ঢ','ণ','ত','থ','দ','ধ','ন',
+'প','ফ','ব','ভ','ম','য','র','ল','শ','ষ',
+'স','হ','ড়','ঢ়','য়','ৎ','ং','ঃ','ঁ'
+];
+document.getElementById('banjonGrid').innerHTML=
+banjon.map(x=>`<div class="item">${x}</div>`).join('');
+
+const kar=[
+'অ-কার (ক)','আ-কার (া)','ই-কার (ি)',
+'ঈ-কার (ী)','উ-কার (ু)','ঊ-কার (ূ)',
+'ঋ-কার (ৃ)','এ-কার (ে)','ঐ-কার (ৈ)',
+'ও-কার (ো)','ঔ-কার (ৌ)'
+];
+document.getElementById('karGrid').innerHTML=
+kar.map(x=>`<div class="item">${x}</div>`).join('');
+
+const letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const words=[
+'Apple - আপেল','Ball - বল','Cat - বিড়াল',
+'Dog - কুকুর','Elephant - হাতি','Fish - মাছ',
+'Goat - ছাগল','Hen - মুরগি','Ice - বরফ',
+'Jug - জগ','Kite - ঘুড়ি','Lion - সিংহ',
+'Monkey - বানর','Nest - বাসা','Orange - কমলা',
+'Parrot - টিয়া','Queen - রানি','Rabbit - খরগোশ',
+'Sun - সূর্য','Tiger - বাঘ','Umbrella - ছাতা',
+'Van - গাড়ি','Watch - ঘড়ি','X-ray - এক্স-রে',
+'Yak - ইয়াক','Zoo - চিড়িয়াখানা'
+];
+document.getElementById('englishGrid').innerHTML=
+letters.map((x,i)=>`<div class="item">${x}<small>${words[i]}</small></div>`).join('');
+
+const bn=['শূন্য','এক','দুই','তিন','চার','পাঁচ','ছয়','সাত','আট','নয়',
+'দশ','এগারো','বারো','তেরো','চৌদ্দ','পনেরো','ষোলো','সতেরো','আঠারো','উনিশ',
+'বিশ','একুশ','বাইশ','তেইশ','চব্বিশ','পঁচিশ','ছাব্বিশ','সাতাশ','আটাশ','ঊনত্রিশ',
+'ত্রিশ','একত্রিশ','বত্রিশ','তেত্রিশ','চৌত্রিশ','পঁয়ত্রিশ','ছত্রিশ','সাঁইত্রিশ','আটত্রিশ','ঊনচল্লিশ',
+'চল্লিশ','একচল্লিশ','বিয়াল্লিশ','তেতাল্লিশ','চুয়াল্লিশ','পঁয়তাল্লিশ','ছেচল্লিশ','সাতচল্লিশ','আটচল্লিশ','ঊনপঞ্চাশ',
+'পঞ্চাশ','একান্ন','বায়ান্ন','তিপ্পান্ন','চুয়ান্ন','পঞ্চান্ন','ছাপ্পান্ন','সাতান্ন','আটান্ন','ঊনষাট',
+'ষাট','একষট্টি','বাষট্টি','তেষট্টি','চৌষট্টি','পঁয়ষট্টি','ছেষট্টি','সাতষট্টি','আটষট্টি','ঊনসত্তর',
+'সত্তর','একাত্তর','বাহাত্তর','তিয়াত্তর','চুয়াত্তর','পঁচাত্তর','ছিয়াত্তর','সাতাত্তর','আটাত্তর','ঊনআশি',
+'আশি','একাশি','বিরাশি','তিরাশি','চুরাশি','পঁচাশি','ছিয়াশি','সাতাশি','আটাশি','ঊননব্বই',
+'নব্বই','একানব্বই','বিরানব্বই','তিরানব্বই','চুরানব্বই','পঁচানব্বই','ছিয়ানব্বই','সাতানব্বই','আটানব্বই','নিরানব্বই'
+];
+
+const en=[
+'Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine',
+'Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen',
+'Twenty','Twenty-one','Twenty-two','Twenty-three','Twenty-four','Twenty-five','Twenty-six','Twenty-seven','Twenty-eight','Twenty-nine',
+'Thirty','Thirty-one','Thirty-two','Thirty-three','Thirty-four','Thirty-five','Thirty-six','Thirty-seven','Thirty-eight','Thirty-nine',
+'Forty','Forty-one','Forty-two','Forty-three','Forty-four','Forty-five','Forty-six','Forty-seven','Forty-eight','Forty-nine',
+'Fifty','Fifty-one','Fifty-two','Fifty-three','Fifty-four','Fifty-five','Fifty-six','Fifty-seven','Fifty-eight','Fifty-nine',
+'Sixty','Sixty-one','Sixty-two','Sixty-three','Sixty-four','Sixty-five','Sixty-six','Sixty-seven','Sixty-eight','Sixty-nine',
+'Seventy','Seventy-one','Seventy-two','Seventy-three','Seventy-four','Seventy-five','Seventy-six','Seventy-seven','Seventy-eight','Seventy-nine',
+'Eighty','Eighty-one','Eighty-two','Eighty-three','Eighty-four','Eighty-five','Eighty-six','Eighty-seven','Eighty-eight','Eighty-nine',
+'Ninety','Ninety-one','Ninety-two','Ninety-three','Ninety-four','Ninety-five','Ninety-six','Ninety-seven','Ninety-eight','Ninety-nine'
+];
+
+const digits=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+function bnNum(n){
+ return String(n).replace(/[0-9]/g,d=>digits[Number(d)]);
+}
+
+document.getElementById('numberBody').innerHTML=
+bn.slice(1).map((x,i)=>
+`<tr><td>${bnNum(i+1)}</td><td>${x}</td><td>${en[i+1]}</td></tr>`
+).join('');
+
+let namta='';
+for(let i=1;i<=10;i++){
+ namta+=`<div class="poem"><h3>${i} এর নামতা</h3>`;
+ for(let j=1;j<=10;j++){
+  namta+=`${i} × ${j} = ${i*j}<br>`;
+ }
+ namta+='</div>';
+}
+document.getElementById('tableContent').innerHTML=namta;
+</script>
+
+</body>
+</html>
